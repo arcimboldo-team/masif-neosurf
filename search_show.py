@@ -74,9 +74,10 @@ script.raw(f"cd {script.subfolder}")
 
 
 output_folder = os.path.join("./output", folders[fn], target_name)
-os.makedirs(output_folder, exist_ok=True)
-
 score_file = os.path.join(output_folder, f"scores.tsv")
+
+if REPRESENTATIVE:
+    os.makedirs(output_folder, exist_ok=True)
 
 
 
